@@ -68,3 +68,7 @@ This repository brings together four single-file planners first written in Janua
 They are the grid-and-graph basics behind the motion planning in my [Robot Process Studio](https://github.com/Aakashluharpanchal/robot-process-studio), which plans with MoveIt 2 for six-axis arms.
 
 Apache 2.0.
+
+---
+
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aakashluharpanchal/Aakashluharpanchal/main/brand/mark-dark.png"><img src="https://raw.githubusercontent.com/Aakashluharpanchal/Aakashluharpanchal/main/brand/mark-light.png" width="14" alt=""></picture> <b>Aakash Luharpanchal</b> · robotics engineer · maker of <a href="https://github.com/Aakashluharpanchal/robot-process-studio">Robot Process Studio</a> · <a href="https://aakashluharpanchal.github.io">aakashluharpanchal.github.io</a></sub>
